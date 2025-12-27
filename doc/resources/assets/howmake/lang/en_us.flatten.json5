@@ -1,0 +1,8 @@
+{
+  hexdoc: {
+    howmake: {
+      title: "How Make Book",
+      description: "How Make addon for Hex Casting",
+    },
+  }
+}
